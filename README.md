@@ -5,7 +5,7 @@ Public legal pages for **Harmony Companion** (Google Play privacy policy URL).
 ## Live URL (after Pages is enabled)
 
 ```
-https://<your-github-username>.github.io/harmony-companion-legal/
+https:///harmonycompanion.github.io/harmony-companion-legal/
 ```
 
 Use that URL in Play Console → **App content** → **Privacy policy**.

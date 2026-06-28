@@ -1,7 +1,7 @@
 # Privacy Policy — Harmony Companion
 
 **Last updated:** 2026-06-03  
-**Contact:** zogxray@gmail.com
+**Contact:** viktor.pavlov.arg@gmail.com
 
 ## Summary
 
@@ -73,4 +73,4 @@ We may update this policy before a new store release. The “Last updated” dat
 
 ## Your rights
 
-For questions or requests regarding this policy, contact zogxray@gmail.com. You can delete app data at any time via Android Settings → Apps → Harmony Companion → Storage → Clear data, or by uninstalling the app.
+For questions or requests regarding this policy, contact viktor.pavlov.arg@gmail.com. You can delete app data at any time via Android Settings → Apps → Harmony Companion → Storage → Clear data, or by uninstalling the app.
