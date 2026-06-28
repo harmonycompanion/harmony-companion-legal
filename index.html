@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Harmony Companion</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1a1a1a;
+      --muted: #555;
+      --bg: #faf9f7;
+      --card: #fff;
+      --border: #e4dfd6;
+      --link: #5c4d3a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #ece8e1;
+        --muted: #b8b0a6;
+        --bg: #141310;
+        --card: #1c1a17;
+        --border: #3a3530;
+        --link: #d4c4a8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 2rem 0 0.75rem;
+      font-family: system-ui, sans-serif;
+    }
+    p, li { margin: 0.6rem 0; }
+    ul { padding-left: 1.25rem; }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      font-family: system-ui, sans-serif;
+    }
+    a { color: var(--link); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      margin: 1rem 0;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.5rem 0.6rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { font-family: system-ui, sans-serif; background: var(--card); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.1rem;
+      margin: 1rem 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Harmony Companion</h1>
+    <p class="meta">
+      <strong>Last updated:</strong> 2026-06-03<br>
+      <strong>Contact:</strong> <a href="mailto:zogxray@gmail.com">zogxray@gmail.com</a>
+    </p>
+
+    <h2>Summary</h2>
+    <p>
+      Harmony Companion is designed to work <strong>on your device</strong>.
+      We do not operate a user account system in the app and do not sell your data.
+      Practice data (plans, notes, settings) is stored locally unless you use system
+      backup features described below.
+    </p>
+
+    <h2>What stays on your device</h2>
+    <p>Examples of data stored only on the phone or tablet:</p>
+    <ul>
+      <li>Harmony and metronome settings</li>
+      <li>Fraction circle plans, attention maps, body assessments, Thibault boards</li>
+      <li>Calendar markers, compass intended heading, clock/alarm preferences</li>
+      <li>App language choice</li>
+      <li>Grimoire chat threads, messages, and media attachments (when you use that feature)</li>
+      <li>On-device AI model files you download</li>
+    </ul>
+    <p>This data is not transmitted to us by the app.</p>
+
+    <h2>Grimoire (optional AI chat)</h2>
+    <div class="card">
+      <p>Grimoire is an optional in-app chat feature. By default, inference can run <strong>on-device</strong> using models you download to the phone.</p>
+      <p>If you choose optional integrations:</p>
+      <ul>
+        <li><strong>Google AI Studio</strong> — you provide your own API key (stored encrypted on the device). Prompts and attachments you send are transmitted to Google’s Generative Language API under Google’s terms.</li>
+        <li><strong>Ollama (LAN)</strong> — you configure a host on your network. Content you send goes to that server, not to us.</li>
+        <li><strong>Hugging Face</strong> — you may provide a read token to download models. Downloads are between your device and Hugging Face.</li>
+      </ul>
+      <p>API keys and tokens are stored with Android Keystore-backed encryption when the device supports it. We do not receive or store them on our servers.</p>
+    </div>
+
+    <h2>Permissions and why they are used</h2>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Internet</strong></td>
+          <td>Optional model downloads and optional cloud or LAN AI when you enable them.</td>
+        </tr>
+        <tr>
+          <td><strong>Location</strong> (approximate / precise)</td>
+          <td>Solar times on the day clock; compass bearing vs intended azimuth. Used on-device, not sent to our servers.</td>
+        </tr>
+        <tr>
+          <td><strong>Camera</strong></td>
+          <td>Torch flash for metronome beats when you enable flash mode. The app does not capture or store photos or video for the metronome.</td>
+        </tr>
+        <tr>
+          <td><strong>Microphone</strong></td>
+          <td>Optional voice or audio attachments in Grimoire chat when you record them.</td>
+        </tr>
+        <tr>
+          <td><strong>Notifications</strong></td>
+          <td>Foreground session controls while Harmony or Grimoire tasks run in the background.</td>
+        </tr>
+        <tr>
+          <td><strong>Vibrate</strong></td>
+          <td>Metronome pulses when vibration mode is enabled.</td>
+        </tr>
+        <tr>
+          <td><strong>Exact alarms</strong></td>
+          <td>Clock alarms and widget timing you configure.</td>
+        </tr>
+        <tr>
+          <td><strong>Foreground service</strong> (media playback, data sync)</td>
+          <td>Continuous harmony/monitor audio, metronome, and long-running Grimoire indexing when active.</td>
+        </tr>
+        <tr>
+          <td><strong>Wake lock</strong></td>
+          <td>Keeps sessions stable while audio runs with the screen off.</td>
+        </tr>
+        <tr>
+          <td><strong>Boot completed</strong></td>
+          <td>Reschedule clock alarms and widget updates after reboot.</td>
+        </tr>
+        <tr>
+          <td><strong>High sampling rate sensors</strong></td>
+          <td>Motion-driven harmony voices and balance scoring from accelerometer/gyroscope.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>You can deny optional permissions in system settings; related features may be limited.</p>
+
+    <h2>Third parties</h2>
+    <ul>
+      <li><strong>Google Play</strong> (if you install from Play Store) processes downloads per Google’s policies.</li>
+      <li><strong>Google Generative Language API</strong> — only if you configure AI Studio with your own API key.</li>
+      <li><strong>Hugging Face</strong> — only if you download models using your token or a URL you provide.</li>
+      <li><strong>Your Ollama server</strong> — only if you configure LAN access.</li>
+      <li><strong>Device manufacturer</strong> lock-screen / plugin APIs (e.g. Motorola My Screen) only apply if you use those integrations on supported devices.</li>
+      <li>The app <strong>does not</strong> embed third-party advertising or analytics SDKs in the current release.</li>
+    </ul>
+
+    <h2>Backups</h2>
+    <p>
+      If <strong>Android backup</strong> is enabled for the app, the OS may copy app data to your Google account or device backup per your system settings. We do not control that process.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      The app is not directed at children under 13. We do not knowingly collect personal information from children.
+    </p>
+
+    <h2>Changes</h2>
+    <p>
+      We may update this policy before a new store release. The “Last updated” date at the top will change accordingly.
+    </p>
+
+    <h2>Your rights</h2>
+    <p>
+      For questions or requests regarding this policy, contact
+      <a href="mailto:zogxray@gmail.com">zogxray@gmail.com</a>.
+      You can delete app data at any time via Android Settings → Apps → Harmony Companion → Storage → Clear data, or by uninstalling the app.
+    </p>
+  </main>
+</body>
+</html>
