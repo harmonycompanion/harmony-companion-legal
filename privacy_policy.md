@@ -1,11 +1,10 @@
-# Privacy Policy — Harmony Companion
-
+# Privacy Policy — Harmonia Companion
 **Last updated:** 2026-06-03  
 **Contact:** viktor.pavlov.arg@gmail.com
 
 ## Summary
 
-Harmony Companion is designed to work **on your device**. We do not operate a user account system in the app and do not sell your data. Practice data (plans, notes, settings) is stored locally unless you use system backup features described below.
+Harmonia Companion is designed to work **on your device**. We do not operate a user account system in the app and do not sell your data. Practice data (plans, notes, settings) is stored locally unless you use system backup features described below.
 
 ## What stays on your device
 
