@@ -1,6 +1,6 @@
 # harmony-companion-legal
 
-Public legal pages for **Harmony Companion** (Google Play privacy policy URL).
+Public legal pages for **Harmonia Companion** (Google Play privacy policy URL).
 
 ## Live URL (after Pages is enabled)
 
